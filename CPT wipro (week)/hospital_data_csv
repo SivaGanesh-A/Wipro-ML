@@ -1,0 +1,7 @@
+patiencet_ID,Name,Age,Department,Bill
+P001,Vijay,34.0,carona,7000.0
+P002,ajay,30.0,cancer,8000.0
+P003,qimal,,Neurology,9000.0
+P004,kesava,60.0,Cancer,10000.0
+P005,sai,25.0,covid,11000.0
+P006,,50.0,ICU,
